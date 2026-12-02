@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://dice-roller.github.io/documentation/dice-roller-logo.png" alt="Dice Roller" width="160">
+  <img src="https://assets.dice-roller.dev/logos/logo.svg" alt="Dice Roller" width="160">
 </p>
 
 # Dice Roller
