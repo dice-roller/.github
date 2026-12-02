@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://assets.dice-roller.dev/logos/logo.svg" alt="RPG Dice Roller" width="200"/>
+</p>
+
 # Dice Roller organisation GitHub configuration
 
 Reusable GitHub Actions workflows and workflow templates for the Dice Roller organisation.
